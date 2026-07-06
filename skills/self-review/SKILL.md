@@ -23,7 +23,8 @@ memory; your write calls may have partially failed or layered). Then check:
 **1. Velocity variance per part.**
 - FAIL if any part holds a single velocity for a full bar or more
   (exception: four-on-floor kick may sit in a spread of up to 8).
-- FAIL if a full bar of 16th hats spans less than 30 velocity points.
+- FAIL if a bar's hat group (open + closed combined) spans less than 30
+  velocity points while hats subdivide the whole bar.
 - FAIL if any ghost note exceeds 60% of its parent main hit's velocity.
 
 **2. Kick-bass collision.**

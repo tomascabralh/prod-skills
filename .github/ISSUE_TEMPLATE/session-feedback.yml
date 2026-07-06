@@ -1,0 +1,95 @@
+name: Session feedback
+description: Report how a real production session went with these skills.
+  This is how the skills get better; five minutes of your ears is worth
+  more than any symbolic test.
+title: "[session] "
+labels: ["session-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for closing the loop. Skills are versioned; check the
+        `version:` line in each SKILL.md frontmatter you used.
+  - type: checkboxes
+    id: skills-used
+    attributes:
+      label: Skills used
+      options:
+        - label: session-protocol
+        - label: groove
+        - label: rhythm-grammar
+        - label: arrangement-grammar
+        - label: self-review
+        - label: genres
+    validations:
+      required: true
+  - type: input
+    id: skill-versions
+    attributes:
+      label: Skill version(s)
+      description: From the frontmatter, e.g. 0.1.0
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: mcp-server
+    attributes:
+      label: MCP server used
+      description: Name/repo and roughly which version or commit
+      placeholder: "ahujasid/ableton-mcp (main, July 2026)"
+    validations:
+      required: true
+  - type: dropdown
+    id: genre-pack
+    attributes:
+      label: Genre pack
+      options:
+        - house
+        - techno
+        - none / craft defaults
+        - other (say which in the notes)
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent / model
+      placeholder: "Claude Code, Sonnet"
+  - type: textarea
+    id: listen-q1
+    attributes:
+      label: "Listen protocol answer 1: low end"
+      description: Did the kick punch through the bass, or did the low
+        end blur when both played?
+    validations:
+      required: true
+  - type: textarea
+    id: listen-q2
+    attributes:
+      label: "Listen protocol answer 2: turnaround"
+      description: Did phrase boundaries (bar 8, 16) feel like they turned
+        around, or did the loop just restart?
+    validations:
+      required: true
+  - type: textarea
+    id: listen-q3
+    attributes:
+      label: "Listen protocol answer 3: the one change"
+      description: What is the ONE element you changed (or wanted to
+        change) first after listening?
+    validations:
+      required: true
+  - type: textarea
+    id: got-wrong
+    attributes:
+      label: One thing the agent got wrong
+      description: The single clearest miss, in your words. MIDI details
+        (velocities, positions) welcome but not required.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: What worked, session context, links to audio if you
+        want to share.

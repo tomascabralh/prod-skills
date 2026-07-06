@@ -78,8 +78,11 @@ Choose ONE accent scheme per pattern and hold it:
   (0.5, 1.5, 2.5, 3.5) at 84-100; closed 16ths between at 40-58.
 - Downbeat accent (techno, electro): downbeat 16th 72-88, "e" 44-58,
   "and" 60-76, "a" 40-54. The per-beat shape is strong-weak-medium-weak.
-- Within any 16th-hat run, adjacent hits must differ; a full bar of 16th
-  hats needs a velocity spread of at least 30 points top to bottom.
+- Within any 16th-hat run, adjacent hits must differ. Across a full bar,
+  the hat GROUP (open + closed together) needs a velocity spread of at
+  least 30 points top to bottom; a single closed-hat band alone satisfies
+  this only in the downbeat-accent scheme, where closed hats span the
+  whole 40-88 range.
 
 **Percussion (the conversation).**
 - 45-85, the widest band. Percs answer gaps the kick and snare leave;
@@ -219,7 +222,8 @@ What changed and why:
 - Any part holding one velocity for a full bar or more (exception:
   four-on-floor kick, which still wants a spread of up to 8).
 - 16th-note hats above velocity 90 on every position for 4+ bars.
-- Velocity spread under 30 points across a full bar of 16th hats.
+- Velocity spread under 30 points across a full bar of the hat group
+  (open + closed combined).
 - Ghost notes above 60% of their parent hit's velocity.
 - Random timing offsets larger than 0.02 beats applied broadly (the drunk
   drummer); any timing offset on a downbeat kick.

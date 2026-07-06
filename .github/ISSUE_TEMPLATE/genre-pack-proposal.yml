@@ -1,0 +1,81 @@
+name: Genre pack proposal
+description: Propose a new genre data pack (~50 lines of parameters; craft
+  files never change for a genre).
+title: "[genre-pack] "
+labels: ["genre-pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read `skills/genres/SKILL.md` first: a pack is 60 lines or less of
+        pure parameters using the template there. If your genre needs a
+        craft rule changed, that is a different issue; packs never touch
+        craft files.
+  - type: input
+    id: genre-name
+    attributes:
+      label: Genre name
+      placeholder: "uk garage"
+    validations:
+      required: true
+  - type: input
+    id: bpm
+    attributes:
+      label: BPM range and default
+      placeholder: "130-135, default 132"
+    validations:
+      required: true
+  - type: input
+    id: swing
+    attributes:
+      label: Swing % range and which roles swing
+      placeholder: "60-65%; hats, ghosts, bass, and shuffled kicks"
+    validations:
+      required: true
+  - type: textarea
+    id: grid
+    attributes:
+      label: Drum grid archetype
+      description: 16-step notation per role (X accent, x hit, g ghost,
+        . rest), as in the existing packs.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: bass
+    attributes:
+      label: Bass style, register, note length, kick interlock strategy
+      placeholder: "warped sub stabs; MIDI 28-41; 0.2-0.6 beats; strategy 1 (dovetail)"
+    validations:
+      required: true
+  - type: textarea
+    id: energy
+    attributes:
+      label: Typical energy curve
+      placeholder: "intro 16 > groove 16 > ..."
+    validations:
+      required: true
+  - type: textarea
+    id: tells
+    attributes:
+      label: Exactly 3 "sounds wrong for this genre" tells
+      description: Detectable in MIDI data, not vibes.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Where the numbers come from (articles, spec boxes,
+        measured references). Disputable numbers need sources, same bar
+        as the craft skills.
+    validations:
+      required: true
+  - type: checkboxes
+    id: test-prompt
+    attributes:
+      label: Test requirement
+      options:
+        - label: I will include a test prompt with checkable assertions
+            for tests/prompts.md in the PR
+          required: true
